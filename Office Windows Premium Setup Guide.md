@@ -22,7 +22,7 @@
 
 <!-- دکمه 1 -->
 <div align="center">
-  <a href="https://share.google/PjtwLYy0FPHiIi20r">
+  <a href="https://share.google/7AsZiBlzpqyren83x">
     <img src="https://img.shields.io/badge/DOWNLOAD-E64A19?style=for-the-badge&logo=google&labelColor=1A1A1A&color=E64A19" alt="Download" />
   </a>
 </div>
@@ -213,7 +213,7 @@
 
 <!-- دکمه 2 -->
 <div align="center">
-  <a href="https://share.google/PjtwLYy0FPHiIi20r">
+  <a href="https://share.google/7AsZiBlzpqyren83x">
     <img src="https://img.shields.io/badge/DOWNLOAD-E64A19?style=for-the-badge&logo=google&labelColor=1A1A1A&color=E64A19" alt="Download" />
   </a>
 </div>
@@ -332,7 +332,7 @@ Home، Pro، Enterprise، Education و LTSC.
 
 <!-- دکمه 3 -->
 <div align="center">
-  <a href="https://share.google/PjtwLYy0FPHiIi20r">
+  <a href="https://share.google/7AsZiBlzpqyren83x">
     <img src="https://img.shields.io/badge/DOWNLOAD-E64A19?style=for-the-badge&logo=google&labelColor=1A1A1A&color=E64A19" alt="Download" />
   </a>
 </div>
